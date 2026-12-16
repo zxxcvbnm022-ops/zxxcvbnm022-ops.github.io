@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOAI1 Backup</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.7; color: #1f2328; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #59636e; margin-top: 0; }
+  a { color: #0969da; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #59636e; }
+</style>
+</head>
+<body>
+<h1>GOAI1 Backup</h1>
+<p class="sub">內部資料備份工具 · Internal backup utility</p>
+
+<p>GOAI1 Backup 是一個僅供內部使用的排程備份工具。它每天把我們自有系統的資料做成加密壓縮檔，上傳到我們自己的 Google 雲端硬碟，並刪除超過保存期限的舊備份檔。</p>
+
+<p>GOAI1 Backup is an internal, scheduled backup utility. Once a day it uploads an encrypted archive of our own system's data to our own Google Drive and removes expired backup archives.</p>
+
+<h2>使用的 Google 權限 · Google access</h2>
+<p>本工具只使用 Google Drive 的 <code>drive.file</code> 權限：只能存取本工具自己建立的檔案，無法查看或修改雲端硬碟中的其他檔案。</p>
+<p>This tool only requests the Google Drive <code>drive.file</code> scope, which limits access to files the tool itself creates. It cannot see or change any other files in Google Drive.</p>
+
+<p>本工具不對外提供服務，也不開放其他使用者登入。<br>This tool is not offered to the public and is not intended for other users.</p>
+
+<p><a href="privacy.html">隱私權政策 · Privacy Policy</a></p>
+
+<footer>聯絡 · Contact: <a href="https://github.com/zxxcvbnm022-ops">github.com/zxxcvbnm022-ops</a></footer>
+</body>
+</html>
